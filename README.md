@@ -1,19 +1,20 @@
 # 🎮 Mega Lakes Adventure
 
-A **90s arcade-style endless runner** built with vanilla HTML5 Canvas and JavaScript — no frameworks, no build step, fully self-contained in a single `index.html`.
+A **90s arcade-style runner** game inspired by the character names from the Intel Core Ultra Processor family code names.
+
 
 ## Play
 
-👉 **[Play Now](https://your-project.vercel.app)** ← update this after deploying
+👉 **[Play Now](https://mega-lakes.vercel.app/)** 
 
 ## Characters
 
 | Character | Attack | Jump Height | Style |
 |-----------|--------|-------------|-------|
-| **Panther** | Claw slash (80px) | High | Dark jungle night |
-| **Wildcat** | Claw slash (100px) | Very high | Savanna sunset |
-| **Nova** | Spear thrust (180px) | High | Space station |
-| **Arrow** | Energy arrow (250px) | Medium | Archery range |
+| **Panther** | Claw slash | High | Dark jungle night |
+| **Wildcat** | Claw slash | Very high | Savanna sunset |
+| **Nova** | Spear thrust | High | Space station |
+| **Arrow** | Energy arrow | Medium | Archery range |
 
 ## How to Play
 
